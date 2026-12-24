@@ -16,7 +16,7 @@ Download [`genshin_zh.zip`](https://github.com/caocaochan/genshin-yomitan/releas
 ## Contents
 
 <!-- stats:start -->
-- 21,164 headwords from game version Add .gitattributes (`Add .gitattributes`, 2026-12-20), 37,880 simplified and traditional lookup entries
+- 21,164 headwords from game version 7.3.0 (`CNRELWin7.3.0_R50170760_S50181778_D50196918`, 2026-12-24), 37,880 simplified and traditional lookup entries
 - Senses by category: 角色 129、地区 826、敌人 358、生物 226、武器 264、圣遗物 417、道具 5,125、摆设 3,270、衣装 29、风之翼 19、天赋 840、命之座 966、武器特效 224、术语 125、书籍 79、任务 2,833、七圣召唤 511、NPC 5,823
 - Yomitan packages: dictionary format 3; `genshin_zh.zip` 4.3 MB, `genshin_en.zip` 4.5 MB
 <!-- stats:end -->
